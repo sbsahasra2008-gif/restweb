@@ -95,11 +95,10 @@ Publish the website in the given URL.
 
 
 ## OUTPUT:
-![alt text](<Screenshot 2026-12-12 102812.png>)
-![alt text](<Screenshot 2026-12-12 102843.png>)
-![alt text](<Screenshot 2026-12-12 102944.png>)
-![alt text](<Screenshot 2026-12-12 103230.png>)
-![alt text](<Screenshot 2026-12-12 103046.png>)
+<img width="1908" height="921" alt="Screenshot 2026-12-12 102843" src="https://github.com/user-attachments/assets/3b4384c4-2ef3-4f78-aaa3-cc32410a60a7" />
+<img width="1907" height="926" alt="Screenshot 2026-12-12 102944" src="https://github.com/user-attachments/assets/a32c6b1b-68a2-493c-9dc3-201dc94decf4" />
+<img width="1907" height="916" alt="Screenshot 2026-12-12 103230" src="https://github.com/user-attachments/assets/7836aee1-11c1-45e2-aa66-6c65d4d3c649" />
+<img width="1907" height="862" alt="Screenshot 2026-12-12 103046" src="https://github.com/user-attachments/assets/dcd8abe5-e7dc-4a09-9258-1b285c0adc20" />
 
 
 ## RESULT:
